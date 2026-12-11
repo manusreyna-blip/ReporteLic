@@ -1,6 +1,6 @@
 {
-  "date": "Miércoles, 9 de diciembre de 2026",
-  "date_iso": "2026-12-09",
+  "date": "Viernes, 11 de diciembre de 2026",
+  "date_iso": "2026-12-11",
   "sources_checked": "4 ok / 0 con falla",
   "sources_ok": [
     "COMPR.AR",
@@ -11,8 +11,8 @@
   "sources_failed": [],
   "pipeline_stats": {
     "raw": 30,
-    "deduped": 25,
-    "active": 18,
+    "deduped": 30,
+    "active": 22,
     "candidates": 1
   },
   "summary": "1 licitaciones tecnológicas activas detectadas, 0 con probabilidad alta (≥65) y 1 con apertura en menos de 10 días. Productos con más demanda: MuleSoft.",
@@ -21,17 +21,17 @@
       "title": "Búsqueda",
       "agency": "SecretaríaLegal y Técnica",
       "source": "BO-Nación",
-      "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2421781/20261209",
-      "process_id": "0030/2026",
-      "description": "BOLETIN OFICIAL REPUBLICA ARGENTINA - ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD - Licitación Pública 0030/2026 Toggle navigation Boletín Oficial de la República Argentina Institucional Productos y servicios Preguntas Frecuentes Contacto × Edición del 9 de Diciembre de 2026 Ediciones Anteriores Búsqueda avanzada Secciones Búsqueda Cantidad de resultados Búsqueda avanzada Legislación y Avisos Oficiales Primera Sección Sociedades y Avisos Judiciales Segunda Sección Contrataciones Tercera Sección Volver Contrataciones Tercera sección Tercera EFECTOS VARIOS Detalle | | Ver páginas publicadas Ver texto del aviso ADMINISTRACIÓN NACIONAL DE ESTABLECIMIENTOS DE SALUD Licitación Pública 0030/2026 UOC: 509/1 - Compras y Contrataciones - Hospital Nac Prof Alejandro Posadas Ejercicio: 2026 Clase: Única Nacional Modalidad: Orden de compra abierta Expediente N°: EX-2026-80157118- -APN-DCYC#HP Objeto: INSUMOS DESCARTABLES DE AFÉRESIS PARA HEMOTERAPIA CON APARATOLOGÍA A PRÉSTAMO Retiro del Pliego de Bases y Condiciones Lugar y dirección: El pliego se puede adquirir participando del proceso en COMPR.AR. Plazo y horario: De 09/12/2026 08:00:00 a 18/12/2026 13:00:00 Consulta del Pliego de B",
+      "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422094/20261211",
+      "process_id": "91/2026",
+      "description": "BOLETIN OFICIAL REPUBLICA ARGENTINA - HOSPITAL DE PEDIATRÍA S.A.M.I.C. “PROF. DR. JUAN P. GARRAHAN” - Licitación Pública 91/2026 Toggle navigation Boletín Oficial de la República Argentina Institucional Productos y servicios Preguntas Frecuentes Contacto × Edición del 11 de Diciembre de 2026 Ediciones Anteriores Búsqueda avanzada Secciones Búsqueda Cantidad de resultados Búsqueda avanzada Legislación y Avisos Oficiales Primera Sección Sociedades y Avisos Judiciales Segunda Sección Contrataciones Tercera Sección Volver Contrataciones Tercera sección Tercera EQ. Y SUM. MEDICINA, ODONTOLOGIA Y VETERINARIA Detalle | | Ver páginas publicadas Ver texto del aviso HOSPITAL DE PEDIATRÍA S.A.M.I.C. “PROF. DR. JUAN P. GARRAHAN” Licitación Pública 91/2026 LLAMADO A LICITACIÓN OBJETO: Adquisición de respiradores y calentadores-humidificadores para áreas de terapia intensiva pediátrica y neonatal del Hospital. Importante: Las consultas respecto al presente pliego serán recepcionadas por escrito hasta el día 15/12/2026 a las 10:00 horas en el Departamento Contrataciones o por correo electrónico: contratacionesbienes@garrahan.gov.ar. APERTURA DE OFERTAS: 21/12/2026 a las 10:00 horas en el Departam",
       "budget": "N/D",
-      "opening_date": "2026-12-18",
+      "opening_date": "2026-12-21",
       "jurisdiction": "Nación",
-      "probability": 42,
+      "probability": 56,
       "products": [
         "MuleSoft"
       ],
-      "rationale": "Score por reglas (sin IA): señales detectadas — api."
+      "rationale": "Score por reglas (sin IA): señales detectadas — api, esb."
     }
   ]
 }
