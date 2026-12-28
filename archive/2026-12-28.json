@@ -1,0 +1,35 @@
+{
+  "date": "Lunes, 28 de diciembre de 2026",
+  "date_iso": "2026-12-28",
+  "sources_checked": "4 ok / 0 con falla",
+  "sources_ok": [
+    "COMPR.AR",
+    "CONTRAT.AR",
+    "BAC",
+    "BO-Nación"
+  ],
+  "sources_failed": [],
+  "pipeline_stats": {
+    "raw": 30,
+    "deduped": 25,
+    "active": 13,
+    "candidates": 1
+  },
+  "summary": "1 licitaciones tecnológicas activas detectadas, 0 con probabilidad alta (≥65) y 0 con apertura en menos de 10 días. Productos con más demanda: N/D.",
+  "tenders": [
+    {
+      "title": "Búsqueda",
+      "agency": "SecretaríaLegal y Técnica",
+      "source": "BO-Nación",
+      "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422869/20261228",
+      "process_id": "0006/2026",
+      "description": "BOLETIN OFICIAL REPUBLICA ARGENTINA - MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO - Licitación Pública 0006/2026 Toggle navigation Boletín Oficial de la República Argentina Institucional Productos y servicios Preguntas Frecuentes Contacto × Edición del 28 de Diciembre de 2026 Ediciones Anteriores Búsqueda avanzada Secciones Búsqueda Cantidad de resultados Búsqueda avanzada Legislación y Avisos Oficiales Primera Sección Sociedades y Avisos Judiciales Segunda Sección Contrataciones Tercera Sección Volver Contrataciones Tercera sección Tercera SERVICIOS DIVERSOS Detalle | | Ver páginas publicadas Ver texto del aviso MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO Licitación Pública 0006/2026 UOC: 507 - Ministerio de Desregulación y Transformación del Estado Ejercicio: 2026 Clase: Única Nacional Modalidad: Sin modalidad Expediente N°: EX-2026-112291328- -APN-DCPYS#MDYTE Objeto: SERVICIO DE IMPRESIÓN, COPIADO Y DIGITALIZACIÓN DE DOCUMENTOS Retiro del Pliego de Bases y Condiciones Lugar y dirección: El pliego se puede adquirir participando del proceso en COMPR.AR. Plazo y horario: De 28/12/2026 10:00:00 a 12/01/2027 14:00:00 Consulta del Pliego de Bases y Condiciones ",
+      "budget": "N/D",
+      "opening_date": "2027-01-12",
+      "jurisdiction": "Nación",
+      "probability": 42,
+      "products": [],
+      "rationale": "Score por reglas (sin IA): señales detectadas — digitalizacion."
+    }
+  ]
+}
