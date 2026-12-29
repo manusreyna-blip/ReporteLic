@@ -1,6 +1,6 @@
 {
-  "date": "Lunes, 28 de diciembre de 2026",
-  "date_iso": "2026-12-28",
+  "date": "Martes, 29 de diciembre de 2026",
+  "date_iso": "2026-12-29",
   "sources_checked": "4 ok / 0 con falla",
   "sources_ok": [
     "COMPR.AR",
@@ -11,25 +11,53 @@
   "sources_failed": [],
   "pipeline_stats": {
     "raw": 30,
-    "deduped": 25,
-    "active": 13,
-    "candidates": 1
+    "deduped": 29,
+    "active": 17,
+    "candidates": 3
   },
-  "summary": "1 licitaciones tecnológicas activas detectadas, 0 con probabilidad alta (≥65) y 0 con apertura en menos de 10 días. Productos con más demanda: N/D.",
+  "summary": "3 licitaciones tecnológicas activas detectadas, 0 con probabilidad alta (≥65) y 0 con apertura en menos de 10 días. Productos con más demanda: N/D.",
   "tenders": [
     {
       "title": "Búsqueda",
       "agency": "SecretaríaLegal y Técnica",
       "source": "BO-Nación",
-      "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422869/20261228",
+      "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422951/20261229",
       "process_id": "0006/2026",
-      "description": "BOLETIN OFICIAL REPUBLICA ARGENTINA - MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO - Licitación Pública 0006/2026 Toggle navigation Boletín Oficial de la República Argentina Institucional Productos y servicios Preguntas Frecuentes Contacto × Edición del 28 de Diciembre de 2026 Ediciones Anteriores Búsqueda avanzada Secciones Búsqueda Cantidad de resultados Búsqueda avanzada Legislación y Avisos Oficiales Primera Sección Sociedades y Avisos Judiciales Segunda Sección Contrataciones Tercera Sección Volver Contrataciones Tercera sección Tercera SERVICIOS DIVERSOS Detalle | | Ver páginas publicadas Ver texto del aviso MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO Licitación Pública 0006/2026 UOC: 507 - Ministerio de Desregulación y Transformación del Estado Ejercicio: 2026 Clase: Única Nacional Modalidad: Sin modalidad Expediente N°: EX-2026-112291328- -APN-DCPYS#MDYTE Objeto: SERVICIO DE IMPRESIÓN, COPIADO Y DIGITALIZACIÓN DE DOCUMENTOS Retiro del Pliego de Bases y Condiciones Lugar y dirección: El pliego se puede adquirir participando del proceso en COMPR.AR. Plazo y horario: De 28/12/2026 10:00:00 a 12/01/2027 14:00:00 Consulta del Pliego de Bases y Condiciones ",
+      "description": "BOLETIN OFICIAL REPUBLICA ARGENTINA - MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO - Licitación Pública 0006/2026 Toggle navigation Boletín Oficial de la República Argentina Institucional Productos y servicios Preguntas Frecuentes Contacto × Edición del 29 de Diciembre de 2026 Ediciones Anteriores Búsqueda avanzada Secciones Búsqueda Cantidad de resultados Búsqueda avanzada Legislación y Avisos Oficiales Primera Sección Sociedades y Avisos Judiciales Segunda Sección Contrataciones Tercera Sección Volver Contrataciones Tercera sección Tercera SERVICIOS DIVERSOS Detalle | | Ver páginas publicadas Ver texto del aviso MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO Licitación Pública 0006/2026 UOC: 507 - Ministerio de Desregulación y Transformación del Estado Ejercicio: 2026 Clase: Única Nacional Modalidad: Sin modalidad Expediente N°: EX-2026-112291328- -APN-DCPYS#MDYTE Objeto: SERVICIO DE IMPRESIÓN, COPIADO Y DIGITALIZACIÓN DE DOCUMENTOS Retiro del Pliego de Bases y Condiciones Lugar y dirección: El pliego se puede adquirir participando del proceso en COMPR.AR. Plazo y horario: De 28/12/2026 10:00:00 a 12/01/2027 14:00:00 Consulta del Pliego de Bases y Condiciones ",
       "budget": "N/D",
       "opening_date": "2027-01-12",
       "jurisdiction": "Nación",
       "probability": 42,
       "products": [],
       "rationale": "Score por reglas (sin IA): señales detectadas — digitalizacion."
+    },
+    {
+      "title": "Búsqueda",
+      "agency": "SecretaríaLegal y Técnica",
+      "source": "BO-Nación",
+      "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422956/20261229",
+      "process_id": "0024/2026",
+      "description": "BOLETIN OFICIAL REPUBLICA ARGENTINA - SECRETARÍA GENERAL - Licitación Pública 0024/2026 Toggle navigation Boletín Oficial de la República Argentina Institucional Productos y servicios Preguntas Frecuentes Contacto × Edición del 29 de Diciembre de 2026 Ediciones Anteriores Búsqueda avanzada Secciones Búsqueda Cantidad de resultados Búsqueda avanzada Legislación y Avisos Oficiales Primera Sección Sociedades y Avisos Judiciales Segunda Sección Contrataciones Tercera Sección Volver Contrataciones Tercera sección Tercera SERVICIOS DIVERSOS Detalle | | Ver páginas publicadas Ver texto del aviso SECRETARÍA GENERAL Licitación Pública 0024/2026 UOC: 23/000 - Dirección General de Administración - SG Ejercicio: 2026 Clase: Única Nacional Modalidad: Sin modalidad Expediente N°: EX-2026-118071241- -APN-CGD#SGP Objeto: Renovación del soporte técnico del fabricante (FortiCare), de las suscripciones de servicios de seguridad (FortiGuard) y del licenciamiento de la totalidad de los equipos y licencias que integran la plataforma de seguridad perimetral marca FORTINET, instalados y en producción en la Dirección General de Tecnologías Informáticas y Telecomunicaciones (DGTIT) de la Secretaría General ",
+      "budget": "N/D",
+      "opening_date": "2027-01-14",
+      "jurisdiction": "Nación",
+      "probability": 35,
+      "products": [],
+      "rationale": "Score por reglas (sin IA): señales detectadas — informatica, plataforma."
+    },
+    {
+      "title": "Búsqueda",
+      "agency": "SecretaríaLegal y Técnica",
+      "source": "BO-Nación",
+      "link": "https://www.boletinoficial.gob.ar/detalleAviso/tercera/2422955/20261229",
+      "process_id": "0023/2026",
+      "description": "BOLETIN OFICIAL REPUBLICA ARGENTINA - SUPERINTENDENCIA DE RIESGOS DEL TRABAJO - Licitación Pública 0023/2026 Toggle navigation Boletín Oficial de la República Argentina Institucional Productos y servicios Preguntas Frecuentes Contacto × Edición del 29 de Diciembre de 2026 Ediciones Anteriores Búsqueda avanzada Secciones Búsqueda Cantidad de resultados Búsqueda avanzada Legislación y Avisos Oficiales Primera Sección Sociedades y Avisos Judiciales Segunda Sección Contrataciones Tercera Sección Volver Contrataciones Tercera sección Tercera SERVICIOS DIVERSOS Detalle | | Ver páginas publicadas Ver texto del aviso SUPERINTENDENCIA DE RIESGOS DEL TRABAJO Licitación Pública 0023/2026 UOC: 64/000 - Departamento de Compras y Contrataciones- SRT Ejercicio: 2026 Clase: Única Nacional Modalidad: Sin modalidad Expediente N°: EX-2026-113221983- -APN-SF#SRT Objeto: SERVICIO DE SOPORTE TECNICO ESPECIALIZADO Y SERVICIOS DE INSTALACION PLATAFORMA CISCO Retiro del Pliego de Bases y Condiciones Lugar y dirección: El pliego se puede adquirir participando del proceso en COMPR.AR. Plazo y horario: De 29/12/2026 00:00:00 a 14/01/2027 11:00:00 Consulta del Pliego de Bases y Condiciones Lugar y dirección: L",
+      "budget": "N/D",
+      "opening_date": "2027-01-14",
+      "jurisdiction": "Nación",
+      "probability": 28,
+      "products": [],
+      "rationale": "Score por reglas (sin IA): señales detectadas — plataforma."
     }
   ]
 }
